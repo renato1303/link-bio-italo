@@ -23,7 +23,7 @@ export const Hero: React.FC = () => {
       <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/85 sm:via-transparent to-transparent z-0 pointer-events-none"></div>
 
       {/* Ambient Radial Glow Orb */}
-      <div className="absolute top-1/4 left-1/2 -translate-x-1/2 sm:translate-x-0 sm:left-0 w-80 sm:w-96 h-80 sm:h-96 bg-[#00B3FF]/15 rounded-full blur-3xl pointer-events-none z-0"></div>
+      <div className="absolute top-1/4 left-1/2 -translate-x-1/2 sm:translate-x-0 sm:left-0 w-80 sm:w-96 h-80 sm:h-96 bg-indigo-600/10 rounded-full blur-3xl pointer-events-none z-0"></div>
 
       <div className="relative z-10 max-w-7xl mx-auto w-full flex flex-col items-center sm:items-start text-center sm:text-left">
         <div className="max-w-xl lg:max-w-2xl flex flex-col items-center sm:items-start">
@@ -35,7 +35,7 @@ export const Hero: React.FC = () => {
             transition={{ duration: 0.6 }}
             className="text-[26px] sm:text-4xl md:text-5xl lg:text-6xl font-black text-white tracking-tight leading-[1.2] sm:leading-[1.15] mb-4 sm:mb-5 font-display text-center sm:text-left"
           >
-            <span className="block text-transparent bg-clip-text bg-gradient-to-r from-white via-sky-200 to-[#00B3FF]">
+            <span className="block text-transparent bg-clip-text bg-gradient-to-r from-white via-indigo-100 to-indigo-300">
               {HERO_DATA.title}
             </span>
           </motion.h1>
@@ -61,14 +61,14 @@ export const Hero: React.FC = () => {
               href={HERO_DATA.ctaLink}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center w-full sm:w-auto relative group overflow-hidden rounded-full p-[2px] transition-all duration-300 hover:scale-[1.03] active:scale-95 shadow-xl shadow-[#00B3FF]/35 hover:shadow-2xl hover:shadow-[#00B3FF]/50 min-h-[52px]"
+              className="inline-flex items-center justify-center w-full sm:w-auto relative group overflow-hidden rounded-full p-[2px] transition-all duration-300 hover:scale-[1.03] active:scale-95 shadow-xl shadow-indigo-600/35 hover:shadow-2xl hover:shadow-indigo-500/50 min-h-[52px]"
             >
               {/* Animated Gradient Border */}
-              <span className="absolute inset-0 bg-gradient-to-r from-[#00B3FF] via-cyan-400 to-blue-500 animate-gradient"></span>
+              <span className="absolute inset-0 bg-gradient-to-r from-blue-500 via-indigo-500 to-purple-600 animate-gradient"></span>
               
-              <span className="relative px-6 sm:px-8 py-3.5 sm:py-4.5 rounded-full bg-gradient-to-r from-[#00B3FF] via-cyan-500 to-[#00B3FF] text-white font-black text-sm sm:text-lg tracking-wide flex items-center justify-center text-center overflow-hidden w-full">
+              <span className="relative px-6 sm:px-8 py-3.5 sm:py-4.5 rounded-full bg-gradient-to-r from-blue-600 via-indigo-600 to-indigo-700 text-white font-black text-sm sm:text-lg tracking-wide flex items-center justify-center text-center overflow-hidden w-full">
                 {/* Continuous Shimmer Light Beam Effect */}
-                <span className="absolute inset-0 w-1/2 h-full bg-gradient-to-r from-transparent via-white/40 to-transparent -skew-x-12 animate-shimmer-beam pointer-events-none"></span>
+                <span className="absolute inset-0 w-1/2 h-full bg-gradient-to-r from-transparent via-white/35 to-transparent -skew-x-12 animate-shimmer-beam pointer-events-none"></span>
 
                 <span className="relative z-10 drop-shadow-sm text-center flex items-center justify-center leading-snug w-full">
                   <span>{HERO_DATA.ctaText}</span>

@@ -41,7 +41,7 @@ export const Footer: React.FC = () => {
             className="relative overflow-hidden px-6 py-3 rounded-full bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-500 hover:to-indigo-500 text-white font-extrabold shadow-lg shadow-indigo-600/30 hover:scale-105 active:scale-95 transition-all"
           >
             <span className="absolute inset-0 w-1/2 h-full bg-gradient-to-r from-transparent via-white/30 to-transparent -skew-x-12 animate-shimmer-beam pointer-events-none"></span>
-            <span className="relative z-10">{HERO_DATA.ctaText}</span>
+            <span className="relative z-10">Fazer Teste de Nível</span>
           </a>
 
           <button

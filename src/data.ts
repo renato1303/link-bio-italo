@@ -1,10 +1,10 @@
 import { FeatureCardData, QuizQuestion, Testimonial, FAQItem } from './types';
 
 export const HERO_DATA = {
-  title: "BLACK AUTONOMIA NO INGLÊS",
-  subtitle: "Participe da maior Black Friday da Autonomia da minha história e acesse a oportunidade única para finalmente ganhar autonomia para conversar em Inglês.",
-  ctaText: "QUERO GARANTIR AGORA",
-  ctaLink: "https://form.respondi.app/wPbFXvIj",
+  title: "DESCUBRA SEU NÍVEL DE AUTONOMIA NO INGLÊS",
+  subtitle: "Responda a perguntas rápidas e veja seu resultado em segundos.",
+  ctaText: "Iniciar o QUIZ",
+  ctaLink: "https://form.respondi.app/Dxa9lhhv",
   heroBgImage: "/bg-hero.png",
   stats: [
     { label: "Alunos Testados", value: "+10.000" },
